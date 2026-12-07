@@ -1891,12 +1891,20 @@ const LOGO_DATA_URI = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAAEsCAY
   }
 
   /* ---- Status lookup view ---- */
-  const STATUS_CLASS = { "PENDING REVIEW": "pending", "UNDER REVIEW": "review", "APPROVED": "approved", "ACTIVE MEMBER": "active",
+  const STATUS_CLASS = { "APPLICATION RECEIVED": "pending", "PENDING REVIEW": "pending", "UNDER REVIEW": "review",
+    "INTERVIEW REQUIRED": "review", "INTERVIEW SCHEDULED": "review", "INTERVIEW COMPLETED": "review",
+    "ADDITIONAL INFORMATION REQUIRED": "more", "APPROVED": "approved", "ACTIVE MEMBER": "active",
     "REJECTED": "rejected", "MORE INFORMATION REQUIRED": "more", "INACTIVE": "inactive" };
   const STATUS_NOTE = {
     "PENDING REVIEW": "We have received your application and will review it shortly.",
     "UNDER REVIEW": "Your application is currently being reviewed by the MMLI team.",
     "MORE INFORMATION REQUIRED": "Please check your email for the message from the MMLI team and reply with the details requested.",
+    "APPLICATION RECEIVED": "We have received your application and it is awaiting administrative review.",
+    "INTERVIEW REQUIRED": "A short interview is required. Please watch your email for the invitation.",
+    "INTERVIEW SCHEDULED": "Your interview has been scheduled. Please check your email for the date, time and meeting details.",
+    "INTERVIEW COMPLETED": "Your interview is complete. The MMLI team is preparing the final decision.",
+    "ADDITIONAL INFORMATION REQUIRED": "Please check your email for the information requested by the MMLI team and reply to it.",
+    "REJECTED": "We are unable to approve this application at this time. Please check your email for details.",
     "APPROVED": "Congratulations! Check your email for details."
   };
 
